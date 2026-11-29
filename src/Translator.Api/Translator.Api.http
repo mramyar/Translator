@@ -1,0 +1,14 @@
+@Translator.Api_HostAddress = http://localhost:5168
+
+### 1. Translate English text into French
+POST {{Translator.Api_HostAddress}}/api/Translations
+Content-Type: application/json
+
+{
+  "text": "Hello, how are you?",
+  "targetLanguage": "fr"
+}
+
+### 2. Get translation history
+GET {{Translator.Api_HostAddress}}/api/Translations
+Accept: application/json

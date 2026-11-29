@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="AI_NOTES.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="src/Translator.Api/Translator.Api.csproj" />
+  <Project Path="src/Translator.IntegrationTests/Translator.IntegrationTests.csproj" />
+  <Project Path="src/Translator.UnitTests/Translator.UnitTests.csproj" />
+</Solution>

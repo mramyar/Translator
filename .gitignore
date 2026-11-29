@@ -1,0 +1,29 @@
+
+# Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# Test results
+TestResults/
+*.trx
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets and local configuration
+appsettings.Development.json
+secrets.json
+
+# Operating system
+.DS_Store
+Thumbs.db
